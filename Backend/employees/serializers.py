@@ -1,0 +1,21 @@
+from rest_framework import serializers
+from .models import Employee
+
+
+class EmployeeSerializer(serializers.ModelSerializer):
+
+    username = serializers.CharField(
+        source="user.username",
+        read_only=True
+    )
+
+    class Meta:
+        model = Employee
+        fields = [
+            "id",
+            "username",
+            "phone",
+            "address",
+            "is_available",
+            "created_at"
+        ]

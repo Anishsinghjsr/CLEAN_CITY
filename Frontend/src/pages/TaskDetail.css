@@ -1,0 +1,105 @@
+.task-detail{
+
+    padding:30px;
+
+}
+
+
+.detail-card{
+
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+
+}
+
+
+.detail-card h2{
+
+    color:#16a34a;
+
+}
+
+
+.detail-card p{
+
+    font-size:16px;
+    line-height:1.6;
+
+}
+
+
+.complete-btn{
+
+    margin-top:20px;
+    background:#16a34a;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+
+}
+
+
+.complete-btn:hover{
+
+    background:#15803d;
+
+}
+
+.task-detail{
+
+    padding:30px;
+
+}
+
+
+.task-detail h2{
+
+    margin-bottom:20px;
+
+}
+
+
+.detail-card{
+
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+.detail-card p{
+
+    font-size:16px;
+    margin:12px 0;
+
+}
+
+
+.status{
+
+    background:#16a34a;
+    color:white;
+    padding:6px 12px;
+    border-radius:20px;
+
+}
+
+
+.back-btn{
+
+    margin-top:20px;
+    padding:10px 20px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+
+}

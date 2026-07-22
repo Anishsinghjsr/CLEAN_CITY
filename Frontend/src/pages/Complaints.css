@@ -1,0 +1,101 @@
+.complaints{
+    width:100%;
+}
+
+.page-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.page-header h1{
+    color:#111827;
+}
+
+.page-header input{
+    width:280px;
+    padding:12px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    outline:none;
+}
+
+.table-box{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#f3f4f6;
+    padding:15px;
+    text-align:left;
+}
+
+td{
+    padding:15px;
+    border-bottom:1px solid #e5e7eb;
+}
+
+tr:hover{
+    background:#f9fafb;
+}
+
+.empty{
+    text-align:center;
+    padding:30px;
+}
+
+.status{
+    padding:6px 12px;
+    border-radius:20px;
+    color:white;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.status.pending{
+    background:#f97316;
+}
+
+.status.assigned{
+    background:#2563eb;
+}
+
+.status.in_progress{
+    background:#eab308;
+}
+
+.status.completed{
+    background:#22c55e;
+}
+
+.status.verified{
+    background:#14b8a6;
+}
+
+@media(max-width:768px){
+
+    .page-header{
+        flex-direction:column;
+        gap:15px;
+        align-items:flex-start;
+    }
+
+    .page-header input{
+        width:100%;
+    }
+
+    .table-box{
+        overflow-x:auto;
+    }
+
+}
+

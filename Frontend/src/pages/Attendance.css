@@ -1,0 +1,96 @@
+.attendance{
+    width:100%;
+}
+
+.attendance-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+    gap:20px;
+}
+
+.attendance-header h1{
+    font-size:32px;
+    color:#111827;
+}
+
+.attendance-header input{
+    width:300px;
+    padding:12px 15px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    outline:none;
+}
+
+.attendance-header input:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 8px rgba(37,99,235,.2);
+}
+
+.table-box{
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+thead{
+    background:#f3f4f6;
+}
+
+th,
+td{
+    padding:15px;
+    text-align:left;
+}
+
+td{
+    border-bottom:1px solid #e5e7eb;
+}
+
+tbody tr:hover{
+    background:#f9fafb;
+}
+
+.empty{
+    text-align:center;
+    padding:40px;
+    color:#6b7280;
+}
+
+.status{
+    display:inline-block;
+    padding:7px 14px;
+    border-radius:20px;
+    color:white;
+    font-size:13px;
+    font-weight:600;
+}
+
+.status.present{
+    background:#22c55e;
+}
+
+.status.absent{
+    background:#ef4444;
+}
+
+@media(max-width:768px){
+
+    .attendance-header{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .attendance-header input{
+        width:100%;
+    }
+
+}
